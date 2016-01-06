@@ -1,1 +1,27 @@
-Welcome to the civic-graph wiki!
+Civic Graph
+======================
+
+### What is Civic Graph?
+
+[Civic Graph](http://civicgraph.io/) is a web application for better understanding the field of civic technology through an intuitive and interactive graphical network view. Nodes represent entities, which could consist of people or organizations involved in the field of civic technology. The links among the entities represent the types of relationships or connections these entities share.
+
+Filtering options provide a unique method for visualizing certain aspects of the civic technology space.
+
+|Type of Entities | Color Representation
+|----------------|-----------------
+|`For-Profit`|`Green`
+|`Non-Profit`|`Blue`
+|`Government`|`Red`
+|`Individuals`|`Orange`
+
+|Type of Connections | Color Representation
+|----------------|-----------------
+|`Funding`|`Red`
+|`Data`|`Blue`
+|`Employment`|`Purple`
+|`Collaboration`|`Orange`
+
+### Contents of this Wiki
+
+* [Getting Started](https://github.com/MicrosoftTCE/civic-graph/wiki/getting-started) with development
+* [How to contribute](https://github.com/MicrosoftTCE/civic-graph/wiki/workflow) back to the project
