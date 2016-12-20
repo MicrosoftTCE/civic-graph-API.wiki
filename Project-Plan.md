@@ -34,3 +34,11 @@ Need implementing:
 * Shareable URL w/ subnetworks
 * Ability to zoom into network
 * High-level intro / explanation to user
+
+## Rejigger hosting
+
+* Want to move away from single VM to hosted Azure services:
+ * Azure Web Apps
+ * Azure MySQL
+ * Azure Redis
+ * etc.
